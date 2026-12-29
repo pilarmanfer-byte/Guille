@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>La mina curiosa</title>
+<meta name="claude:search" content="Juego infantil de vagonetas en una mina para uno o dos jugadores. Se viaja por la vía cogiendo gemas, se elige camino resolviendo acertijos de matemáticas de primaria, letras, series y sombras, y un error puede acabar en un precipicio. Los personajes son dibujos a lápiz de un cuaderno, recortados y coloreados. Pantalla partida, seis minas y cuatro niveles, uno de matemáticas de segundo de primaria.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grandstander:wght@500;700;900&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head><body>
+<canvas id="fondo" aria-hidden="true"></canvas>
+
+<main id="inicio" class="pantalla">
+  <h1>La mina <span>curiosa</span></h1>
+  <div class="fila">
+    <button id="uno" class="madera grande">1 jugador</button>
+    <button id="dos" class="madera grande">2 jugadores</button>
+  </div>
+  <div id="desfile" aria-hidden="true"></div>
+</main>
+
+<main id="elegir" class="pantalla" hidden>
+  <div class="hoja ancha">
+    <h2 id="eligeTit">¿Quién conduce?</h2>
+    <div id="caras"></div>
+    <h3>¿Cómo de difícil?</h3>
+    <div id="niveles" class="fila"></div>
+    <div class="fila pie">
+      <button id="volver1" class="madera claro">Atrás</button>
+      <button id="alMapa" class="madera" disabled>¡A la mina!</button>
+    </div>
+  </div>
+</main>
+
+<main id="mapa" class="pantalla" hidden>
+  <h2 class="cartel">Elige una mina</h2>
+  <div id="minas"></div>
+  <p id="controles"></p>
+  <button id="volver2" class="madera claro">Atrás</button>
+</main>
+
+<main id="juego" hidden>
+  <div id="paneles"></div>
+  <div id="arriba">
+    <button id="son" class="redondo" aria-label="Sonido"></button>
+    <button id="pausa" class="redondo" aria-label="Pausa"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></svg></button>
+  </div>
+</main>
+
+<div id="dialogo" hidden><div class="hoja" role="dialog" aria-modal="true" id="dentro"></div></div>
+
+<script src="acertijos.js"></script>
+<script src="mates2.js"></script>
+<script src="tunel.js"></script>
+<script src="juego.js"></script>
+</body></html>
